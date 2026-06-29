@@ -1,0 +1,3 @@
+## Template – kopiere diese Datei als local.properties und passe den Pfad an.
+## Diese Datei wird NICHT in Git eingecheckt.
+sdk.dir=/path/to/your/Android/Sdk
