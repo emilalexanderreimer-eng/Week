@@ -17,7 +17,6 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.hilt.navigation.compose.hiltViewModel
-import androidx.print.PrintHelper
 import com.weekplanner.app.data.model.Event
 import com.weekplanner.app.print.WeekPrintAdapter
 import com.weekplanner.app.ui.components.EventDialog

@@ -112,6 +112,8 @@ fun EventDialog(
                                 weekYear = weekYear,
                                 weekNumber = weekNumber,
                                 title = "",
+                                hourOfDay = h,
+                                minuteOfHour = m,
                             )).copy(
                                 title = title.trim(),
                                 description = description.trim(),
